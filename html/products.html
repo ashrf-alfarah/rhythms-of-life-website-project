@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتجاتنا - إيقاعات الحياة</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/fontawesome.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">
+                    <i class="fas fa-headphones"></i> إيقاعات الحياة
+                </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mr-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html"><i class="fas fa-home"></i> الرئيسية</a>
+                        </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" href="#"><i class="fas fa-shopping-bag"></i> منتجاتنا</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html"><i class="fas fa-info-circle"></i> من نحن</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html"><i class="fas fa-envelope"></i> تواصل معنا</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="login.html" class="nav-link"><i class="fas fa-sign-in-alt"></i> تسجيل الدخول</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="signup.html" class="nav-link"><i class="fas fa-user-plus"></i> إنشاء حساب</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container mt-5">
+            <div class="text-center mb-5">
+                <h1 style="color: #667eea;">
+                    <i class="fas fa-shopping-bag"></i> منتجاتنا
+                </h1>
+                <p class="lead">اكتشف مجموعتنا المتميزة من السماعات عالية الجودة</p>
+            </div>
+
+            <!-- فلتر المنتجات -->
+            <div class="row mb-4">
+                <div class="col-md-12 text-center">
+                    <div class="btn-group" role="group">
+                        <button type="button" class="btn btn-outline-primary active" onclick="filterProducts('all')">
+                            <i class="fas fa-th"></i> جميع المنتجات
+                        </button>
+                        <button type="button" class="btn btn-outline-primary" onclick="filterProducts('wireless')">
+                            <i class="fas fa-wifi"></i> لاسلكية
+                        </button>
+                        <button type="button" class="btn btn-outline-primary" onclick="filterProducts('wired')">
+                            <i class="fas fa-plug"></i> سلكية
+                        </button>
+                        <button type="button" class="btn btn-outline-primary" onclick="filterProducts('gaming')">
+                            <i class="fas fa-gamepad"></i> ألعاب
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- شبكة المنتجات -->
+            <div class="row" id="products-grid">
+                <!-- سماعة لاسلكية 1 -->
+                <div class="col-lg-4 col-md-6 mb-4 product-item" data-category="wireless">
+                    <div class="card h-100" style="background: rgba(255,255,255,0.95); border-radius: 15px; border: none; box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: transform 0.3s ease;">
+                        <img src="../images/airpods-pro.jpg" class="card-img-top" alt="سماعة AirPods Pro" style="border-radius: 15px 15px 0 0; height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #667eea;">
+                                <i class="fas fa-headphones"></i> سماعة AirPods Pro
+                            </h5>
+                            <p class="card-text">سماعات لاسلكية متطورة مع تقنية إلغاء الضوضاء النشطة وجودة صوت استثنائية. مثالية للاستخدام اليومي والسفر.</p>
+                            <div class="mb-3">
+                                <span class="badge badge-success"><i class="fas fa-wifi"></i> لاسلكية</span>
+                                <span class="badge badge-info"><i class="fas fa-volume-off"></i> إلغاء ضوضاء</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h4 text-success font-weight-bold">$299</span>
+                                <button class="btn btn-primary btn-add-to-cart" data-product="AirPods Pro" data-price="299">
+                                    <i class="fas fa-shopping-cart"></i> أضف للسلة
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- سماعة سلكية 1 -->
+                <div class="col-lg-4 col-md-6 mb-4 product-item" data-category="wired">
+                    <div class="card h-100" style="background: rgba(255,255,255,0.95); border-radius: 15px; border: none; box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: transform 0.3s ease;">
+                        <img src="../images/sony-headphones.jpg" class="card-img-top" alt="سماعة Sony WH-1000XM4" style="border-radius: 15px 15px 0 0; height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #764ba2;">
+                                <i class="fas fa-headphones"></i> سماعة Sony WH-1000XM4
+                            </h5>
+                            <p class="card-text">سماعات احترافية مع تقنية Hi-Res Audio وبطارية تدوم 30 ساعة. تصميم مريح ومثالي للاستوديوهات والاستخدام المهني.</p>
+                            <div class="mb-3">
+                                <span class="badge badge-warning"><i class="fas fa-plug"></i> سلكية</span>
+                                <span class="badge badge-primary"><i class="fas fa-music"></i> Hi-Res</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h4 text-success font-weight-bold">$429</span>
+                                <button class="btn btn-primary btn-add-to-cart" data-product="Sony WH-1000XM4" data-price="429">
+                                    <i class="fas fa-shopping-cart"></i> أضف للسلة
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- سماعة ألعاب 1 -->
+                <div class="col-lg-4 col-md-6 mb-4 product-item" data-category="gaming">
+                    <div class="card h-100" style="background: rgba(255,255,255,0.95); border-radius: 15px; border: none; box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: transform 0.3s ease;">
+                        <img src="../images/gaming-headset.jpg" class="card-img-top" alt="سماعة Gaming Pro" style="border-radius: 15px 15px 0 0; height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #f093fb;">
+                                <i class="fas fa-gamepad"></i> سماعة Gaming Pro
+                            </h5>
+                            <p class="card-text">سماعات مخصصة للألعاب مع ميكروفون عالي الجودة وإضاءة RGB. صوت محيطي 7.1 لتجربة ألعاب غامرة.</p>
+                            <div class="mb-3">
+                                <span class="badge badge-danger"><i class="fas fa-gamepad"></i> ألعاب</span>
+                                <span class="badge badge-secondary"><i class="fas fa-microphone"></i> ميكروفون</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h4 text-success font-weight-bold">$199</span>
+                                <button class="btn btn-primary btn-add-to-cart" data-product="Gaming Pro" data-price="199">
+                                    <i class="fas fa-shopping-cart"></i> أضف للسلة
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- سماعة لاسلكية 2 -->
+                <div class="col-lg-4 col-md-6 mb-4 product-item" data-category="wireless">
+                    <div class="card h-100" style="background: rgba(255,255,255,0.95); border-radius: 15px; border: none; box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: transform 0.3s ease;">
+                        <img src="../images/beats-studio.jpg" class="card-img-top" alt="سماعة Beats Studio" style="border-radius: 15px 15px 0 0; height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #f5576c;">
+                                <i class="fas fa-headphones"></i> سماعة Beats Studio
+                            </h5>
+                            <p class="card-text">سماعات أنيقة مع باس قوي وتصميم عصري. مثالية لمحبي الموسيقى والأناقة. بطارية تدوم 22 ساعة.</p>
+                            <div class="mb-3">
+                                <span class="badge badge-success"><i class="fas fa-wifi"></i> لاسلكية</span>
+                                <span class="badge badge-dark"><i class="fas fa-drum"></i> باس قوي</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h4 text-success font-weight-bold">$249</span>
+                                <button class="btn btn-primary btn-add-to-cart" data-product="Beats Studio" data-price="249">
+                                    <i class="fas fa-shopping-cart"></i> أضف للسلة
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- سماعة سلكية 2 -->
+                <div class="col-lg-4 col-md-6 mb-4 product-item" data-category="wired">
+                    <div class="card h-100" style="background: rgba(255,255,255,0.95); border-radius: 15px; border: none; box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: transform 0.3s ease;">
+                        <img src="../images/audio-technica.jpg" class="card-img-top" alt="سماعة Audio-Technica" style="border-radius: 15px 15px 0 0; height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #667eea;">
+                                <i class="fas fa-headphones"></i> سماعة Audio-Technica
+                            </h5>
+                            <p class="card-text">سماعات احترافية للاستوديو مع دقة صوتية عالية. مصممة للمنتجين الموسيقيين والمهندسين الصوتيين.</p>
+                            <div class="mb-3">
+                                <span class="badge badge-warning"><i class="fas fa-plug"></i> سلكية</span>
+                                <span class="badge badge-info"><i class="fas fa-cogs"></i> احترافية</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h4 text-success font-weight-bold">$329</span>
+                                <button class="btn btn-primary btn-add-to-cart" data-product="Audio-Technica" data-price="329">
+                                    <i class="fas fa-shopping-cart"></i> أضف للسلة
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- سماعة ألعاب 2 -->
+                <div class="col-lg-4 col-md-6 mb-4 product-item" data-category="gaming">
+                    <div class="card h-100" style="background: rgba(255,255,255,0.95); border-radius: 15px; border: none; box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: transform 0.3s ease;">
+                        <img src="../images/hyperx-cloud.jpg" class="card-img-top" alt="سماعة HyperX Cloud" style="border-radius: 15px 15px 0 0; height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: #764ba2;">
+                                <i class="fas fa-gamepad"></i> سماعة HyperX Cloud
+                            </h5>
+                            <p class="card-text">سماعات ألعاب مريحة مع صوت واضح وميكروفون قابل للفصل. مثالية للألعاب التنافسية والبث المباشر.</p>
+                            <div class="mb-3">
+                                <span class="badge badge-danger"><i class="fas fa-gamepad"></i> ألعاب</span>
+                                <span class="badge badge-success"><i class="fas fa-trophy"></i> تنافسية</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h4 text-success font-weight-bold">$149</span>
+                                <button class="btn btn-primary btn-add-to-cart" data-product="HyperX Cloud" data-price="149">
+                                    <i class="fas fa-shopping-cart"></i> أضف للسلة
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- قسم العروض الخاصة -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="card" style="background: linear-gradient(45deg, #667eea, #764ba2); border-radius: 20px; border: none; color: white;">
+                        <div class="card-body text-center p-5">
+                            <h3><i class="fas fa-gift"></i> عروض خاصة</h3>
+                            <p class="lead">احصل على خصم 20% عند شراء سماعتين أو أكثر</p>
+                            <button class="btn btn-light btn-lg">
+                                <i class="fas fa-shopping-bag"></i> تسوق الآن
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer style="margin-top: 100px;">
+        <div class="container">
+            <p><i class="fas fa-copyright"></i> جميع الحقوق محفوظة &copy; 2025 إيقاعات الحياة</p>
+            <p><i class="fas fa-heart" style="color: #f5576c;"></i> صُنع بحب لعشاق الموسيقى</p>
+        </div>
+    </footer>
+
+    <script src="../js/jquery-3.5.1.slim.min.js"></script>
+    <script src="../js/popper.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <script>
+        // فلترة المنتجات
+        function filterProducts(category) {
+            const products = document.querySelectorAll('.product-item');
+            const buttons = document.querySelectorAll('.btn-group .btn');
+            
+            // إزالة الفئة النشطة من جميع الأزرار
+            buttons.forEach(btn => btn.classList.remove('active'));
+            
+            // إضافة الفئة النشطة للزر المحدد
+            event.target.classList.add('active');
+            
+            products.forEach(product => {
+                if (category === 'all' || product.dataset.category === category) {
+                    product.style.display = 'block';
+                    product.style.animation = 'fadeInUp 0.5s ease';
+                } else {
+                    product.style.display = 'none';
+                }
+            });
+        }
+
+        // تأثير الحوم على البطاقات
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+
+        // تأثير إضافة للسلة
+        document.querySelectorAll('.btn-add-to-cart').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const productName = this.getAttribute('data-product');
+                const price = this.getAttribute('data-price');
+                const productCard = this.closest('.card');
+                const productImage = productCard.querySelector('img').src;
+                
+                // إضافة للسلة
+                addToCartFromProducts(productName, price, productImage);
+                
+                // تأثير بصري
+                this.innerHTML = '<i class="fas fa-check"></i> تم الإضافة';
+                this.classList.remove('btn-primary');
+                this.classList.add('btn-success');
+                
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-shopping-cart"></i> أضف للسلة';
+                    this.classList.remove('btn-success');
+                    this.classList.add('btn-primary');
+                }, 2000);
+            });
+        });
+
+        // إضافة منتج للسلة
+        function addToCartFromProducts(productName, price, image) {
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const existingItem = cart.find(item => item.name === productName);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    name: productName,
+                    price: parseFloat(price),
+                    quantity: 1,
+                    image: image,
+                    category: 'سماعات'
+                });
+            }
+            
+            localStorage.setItem('cart', JSON.stringify(cart));
+            
+            // تحديث عداد السلة إذا كان موجوداً
+            const cartCount = document.getElementById('cart-count');
+            if (cartCount) {
+                cartCount.textContent = cart.length;
+            }
+        }
+    </script>
+</body>
+</html>
+

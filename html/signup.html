@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب - إيقاعات الحياة</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/fontawesome.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">
+                    <i class="fas fa-headphones"></i> إيقاعات الحياة
+                </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mr-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html"><i class="fas fa-home"></i> الرئيسية</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html"><i class="fas fa-info-circle"></i> من نحن</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> تواصل معنا</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="login.html" class="nav-link"><i class="fas fa-sign-in-alt"></i> تسجيل الدخول</a>
+                        </li>
+                        <li class="nav-item active">
+                            <a href="#" class="nav-link"><i class="fas fa-user-plus"></i> إنشاء حساب</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container mt-5">
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="card" style="background: rgba(255,255,255,0.95); border-radius: 20px; border: none; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                        <div class="card-body p-5">
+                            <h2 class="text-center mb-4" style="color: #667eea;">
+                                <i class="fas fa-user-plus"></i> إنشاء حساب جديد
+                            </h2>
+                            <form id="signupForm">
+                                <div class="form-group mb-3">
+                                    <label for="fullName"><i class="fas fa-user"></i> الاسم الكامل:</label>
+                                    <input type="text" class="form-control" id="fullName" required placeholder="أدخل اسمك الكامل">
+                                </div>
+                                <div class="form-group mb-3">
+                                    <label for="email"><i class="fas fa-envelope"></i> البريد الإلكتروني:</label>
+                                    <input type="email" class="form-control" id="email" required placeholder="أدخل بريدك الإلكتروني">
+                                </div>
+                                <div class="form-group mb-3">
+                                    <label for="phone"><i class="fas fa-phone"></i> رقم الهاتف:</label>
+                                    <input type="tel" class="form-control" id="phone" required placeholder="أدخل رقم هاتفك">
+                                </div>
+                                <div class="form-group mb-3">
+                                    <label for="password"><i class="fas fa-lock"></i> كلمة المرور:</label>
+                                    <input type="password" class="form-control" id="password" required placeholder="أدخل كلمة المرور">
+                                </div>
+                                <div class="form-group mb-4">
+                                    <label for="confirmPassword"><i class="fas fa-lock"></i> تأكيد كلمة المرور:</label>
+                                    <input type="password" class="form-control" id="confirmPassword" required placeholder="أعد إدخال كلمة المرور">
+                                </div>
+                                <div class="form-check mb-4">
+                                    <input type="checkbox" class="form-check-input" id="agreeTerms" required>
+                                    <label class="form-check-label" for="agreeTerms">
+                                        أوافق على <a href="#" style="color: #667eea;">الشروط والأحكام</a>
+                                    </label>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block mb-3">
+                                    <i class="fas fa-user-plus"></i> إنشاء الحساب
+                                </button>
+                                <div class="text-center">
+                                    <p>لديك حساب بالفعل؟ <a href="login.html" style="color: #667eea;">تسجيل الدخول</a></p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer style="margin-top: 100px;">
+        <div class="container">
+            <p><i class="fas fa-copyright"></i> جميع الحقوق محفوظة &copy; 2025 إيقاعات الحياة</p>
+            <p><i class="fas fa-heart" style="color: #f5576c;"></i> صُنع بحب لعشاق الموسيقى</p>
+        </div>
+    </footer>
+
+    <script src="../js/jquery-3.5.1.slim.min.js"></script>
+    <script src="../js/popper.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <script>
+        document.getElementById('signupForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const fullName = document.getElementById('fullName').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            const agreeTerms = document.getElementById('agreeTerms').checked;
+            
+            // التحقق من صحة البيانات
+            if (!fullName || !email || !phone || !password || !confirmPassword) {
+                alert('يرجى ملء جميع الحقول المطلوبة');
+                return;
+            }
+            
+            if (!email.includes('@')) {
+                alert('يرجى إدخال بريد إلكتروني صحيح');
+                return;
+            }
+            
+            if (password.length < 6) {
+                alert('كلمة المرور يجب أن تكون 6 أحرف على الأقل');
+                return;
+            }
+            
+            if (password !== confirmPassword) {
+                alert('كلمة المرور وتأكيد كلمة المرور غير متطابقين!');
+                return;
+            }
+            
+            if (!agreeTerms) {
+                alert('يجب الموافقة على الشروط والأحكام');
+                return;
+            }
+            
+            alert('تم إنشاء الحساب بنجاح! مرحباً بك في إيقاعات الحياة');
+            // هنا يمكنك إضافة منطق إرسال البيانات إلى الخادم
+        });
+    </script>
+</body>
+</html>
+
